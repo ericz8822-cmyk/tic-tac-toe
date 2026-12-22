@@ -79,6 +79,8 @@ class Board
     end
   end
 
+  private
+
   def check_row(round)
     @board.any? { |row| row.all? { |piece| piece == (round.odd? ? 'x' : 'o') } }
   end
